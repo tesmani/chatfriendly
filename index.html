@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chef Friendly</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-pVf3w6Xh+E5R2p7s9hPmJ7l+2m6j1mTk1Xp3H3Z1KvNqRO6bB0U14tke0n1+GQo3z8i1B+Dz+I3vQm6e5r0RKg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<!-- Font Awesome CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-pVf3w6Xh+E5R2p7s9hPmJ7l+2m6j1mTk1Xp3H3Z1KvNqRO6bB0U14tke0n1+GQo3z8i1B+Dz+I3vQm6e5r0RKg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+
+  <!-- HEADER / NAV -->
+  <header>
+    <div class="container nav-container">
+      <h1>Chef Friendly</h1>
+      <nav class="nav-links">
+        <a href="#menu">Menu</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#book" class="btn">Book Chef</a>
+      </nav>
+      <div class="mobile-menu">&#9776;</div>
+    </div>
+  </header>
+<style>
+    /* HERO */
+.hero {
+  position: relative;
+  background: url('https://wallpaperaccess.com/full/4117465.jpg') no-repeat center/cover;
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+  padding: 0 1rem;
+  overflow: hidden;
+}
+
+/* Dark overlay for better text readability */
+.hero-overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.4);
+  z-index: 1;
+}
+
+/* Hero text */
+.hero-text {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  animation: fadeInUp 1s ease forwards;
+}
+.hero-text h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.6);
+}
+.hero-text p {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  text-shadow: 0 1px 4px rgba(0,0,0,0.6);
+}
+
+/* Hero button with hover ripple */
+.hero-text .btn {
+  padding: 0.8rem 2rem;
+  border-radius: 5px;
+  font-size: 1rem;
+  position: relative;
+  overflow: hidden;
+  transition: 0.4s;
+  background: #e67e22;
+  color: #fff;
+}
+.hero-text .btn::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%) scale(0);
+  width: 300%;
+  height: 300%;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  transition: transform 0.5s ease-out;
+}
+.hero-text .btn:hover::after {
+  transform: translate(-50%, -50%) scale(1);
+}
+
+/* Fade-in animation for hero */
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive adjustments */
+@media(max-width:768px) {
+  .hero-text h2 { font-size: 2rem; }
+  .hero-text p { font-size: 1rem; }
+}
+
+</style>
+  <!-- HERO -->
+  <section class="hero fade-in">
+    <div class="hero-text">
+      <h2>Your Favourite Plate, Perfected</h2>
+      <p style="text-align: center;">Seasonal ingredients. Flavours that excite. Book Chef Friendly for private dinners & events.</p>
+      <a href="#menu" class="btn">Explore Menu</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="container about fade-in">
+    <h3>Meet Chef Friendly</h3>
+    <p style="text-align: center;">Chef Friendly combines West African flavours with refined culinary technique. Passionate about seasonal produce, sustainable sourcing, and food that sparks joy. Available for private dining, events, and meal plans.</p>
+  </section>
+
+  <!-- MENU -->
+  <section id="menu" class="container fade-in">
+    <h3>Signature Menu</h3>
+    <div class="menu-items">
+      <div class="menu-card fade-in">
+        <img src="https://th.bing.com/th/id/R.210878280aca1a6a609bd216c9cd2b06?rik=onkE84LCmT2j6Q&pid=ImgRaw&r=0" alt="Jollof Rice">
+        <h4 style="text-align: center;">Friendly Jollof Experience</h4>
+        <p style="text-align: center;">Smoky tomato rice, grilled protein, <br> spiced greens.</p>
+        
+      </div>
+      <div class="menu-card fade-in">
+        <img src="https://www.shutterstock.com/image-photo/whole-roasted-chicken-vegetables-on-600nw-131671709.jpg" alt="Grilled Chicken">
+        <h4 style="text-align: center;">Firewood Grilled Chicken</h4>
+        <p style="text-align: center;">Charred, juicy, served with roasted  <br>vegetables & herb sauce.</p>
+        
+      </div>
+      <div class="menu-card fade-in">
+        <img src="https://th.bing.com/th/id/OSK.40d23e2a71450edf099928babd1aea8d?w=200&h=126&c=7&rs=1&qlt=80&o=6&cdv=1&dpr=1.5&pid=16.1" alt="Pasta">
+        <h4 style="text-align: center;">7-Spice Pasta Symphony</h4>
+        <p style="text-align: center;">Handmade pasta with aromatic <br> spice butter.</p>
+        
+      </div>
+      <div class="menu-card fade-in">
+        <img src="https://www.theendlessmeal.com/wp-content/uploads/2022/07/salt-and-pepper-fish_-3-768x1151.jpg" alt="Seafood">
+        <h4 style="text-align: center;">Seafood Pepper Pot</h4>
+        <p style="text-align: center;">Shellfish simmered in a rich,<br> spiced pepper sauce.</p>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="container services fade-in">
+    <h3>Services</h3>
+    <div class="service-cards">
+      <div class="service-card fade-in">
+        <h4>Private Dinners</h4>
+        <p>Bespoke multi-course tasting menus at your home.</p>
+      </div>
+      <div class="service-card fade-in">
+        <h4>Event Catering</h4>
+        <p>Weddings, parties, corporate events — we scale for any size.</p>
+      </div>
+      <div class="service-card fade-in">
+        <h4>Weekly Meal Plans</h4>
+        <p>Fresh, balanced meals delivered or picked up weekly.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="container gallery fade-in">
+    <h3>Gallery</h3>
+    <div class="gallery-grid">
+      <img class="gallery-img" src="1.jpg" alt="Dish 1">
+      <img class="gallery-img" src="2.jpg" alt="Dish 2">
+      <img class="gallery-img" src="3.jpg" alt="Dish 3">
+      <img class="gallery-img" src="4.jpg" alt="Dish 4">
+    </div>
+  </section>
+
+<!-- REVIEWS -->
+<section id="reviews" class="container reviews fade-in">
+  <h3>What Clients Say</h3>
+  <div class="review-cards">
+    <div class="review-card">
+      <p>"Chef Friendly’s food made our wedding unforgettable! The flavors were exquisite and presentation top-notch."</p>
+      <div class="reviewer">
+        <strong>— Tola A.</strong>
+        <div class="stars">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star-half-alt"></i>
+        </div>
+      </div>
+    </div>
+    <div class="review-card">
+      <p>"Amazing private dinner experience. Chef Friendly is talented, professional, and the food was divine!"</p>
+      <div class="reviewer">
+        <strong>— Michael O.</strong>
+        <div class="stars">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+        </div>
+      </div>
+    </div>
+    <div class="review-card">
+      <p>"Weekly meal plans are fresh and delicious. I love the flavors and how convenient it is!"</p>
+      <div class="reviewer">
+        <strong>— Ada N.</strong>
+        <div class="stars">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+        </div>
+      </div>
+    </div>
+    <div class="review-card">
+      <p>"I hired Chef Friendly for a corporate event. The guests were blown away—the food, presentation, and service were flawless!"</p>
+      <div class="reviewer">
+        <strong>— Chidi U.</strong>
+        <div class="stars">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+ <style>
+/* REVIEWS SECTION */
+.reviews {
+  text-align: center;
+  margin: 4rem 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* center content horizontally */
+}
+
+.reviews h3 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #e67e22;
+}
+
+/* Review cards container */
+.review-cards {
+  display: flex;
+  flex-wrap: wrap;             /* wrap cards to next line on smaller screens */
+  justify-content: center;     /* center cards horizontally */
+  gap: 1.5rem;
+  max-width: 1200px;
+  width: 100%;
+}
+
+/* Individual review card */
+.review-card {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  width: 300px;               /* fixed width so cards stay centered */
+}
+
+.review-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.review-card p {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+/* Reviewer name and stars */
+.reviewer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.reviewer .stars i {
+  color: #e67e22;
+  margin-left: 2px;
+}
+
+/* Responsive for mobile */
+@media(max-width:768px) {
+  .review-card {
+    width: 90%;             /* almost full width on mobile */
+    padding: 1rem;
+  }
+}
+
+ </style>
+  <!-- BOOKING -->
+  <section id="book" class="container booking fade-in">
+    <h3>Book Chef Friendly</h3>
+    <form>
+      <input type="text" placeholder="Full Name" required>
+      <input type="text" placeholder="Phone / WhatsApp" required>
+      <textarea placeholder="Event details"></textarea>
+      <button type="submit" class="btn">Submit Request</button>
+    </form>
+  </section>
+
+ <footer class="footer fade-in">
+  <div class="container">
+    <p>© 2025 bravotee_d_programmer --- Chef Friendly — All Rights Reserved</p>
+    <div class="socials">
+      <a href="#" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="#" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      <a href="#" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+    </div>
+  </div>
+</footer>
+<style>
+    .footer .socials {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: center;
+}
+.footer .socials a {
+  margin: 0 0.5rem;
+  color: #e67e22;
+  font-size: 1.5rem;
+  transition: transform 0.3s, color 0.3s;
+}
+.footer .socials a:hover {
+  color: #fff;
+  transform: scale(1.2);
+}
+
+</style>
+  </div>
+</footer>
+
+  <!-- LIGHTBOX FOR GALLERY -->
+  <div class="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-img" src="" alt="">
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
